@@ -850,6 +850,10 @@ p {
   color: #9b958c;
 }
 
+.site-footer p {
+  text-wrap: pretty;
+}
+
 .mobile-cta {
   display: none;
   position: fixed;
