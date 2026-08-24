@@ -3,7 +3,7 @@
 - **Pages:** https://cjessup.github.io/matts-smog-paso-robles/
 - **Repo:** https://github.com/cjessup/matts-smog-paso-robles
 - **Folder:** D:\GrokBot-SiteBuilder\matts-smog-paso-robles
-- **Grok CLI (exact):** `grok --cwd "D:\GrokBot-SiteBuilder\matts-smog-paso-robles" -m grok-4.6 --reasoning-effort high --always-approve --permission-mode bypassPermissions --max-turns 80 --no-alt-screen --output-format plain --prompt-file "D:\GrokBot-SiteBuilder\_wsr-45-prompt.md"`
+- **Grok CLI (exact):** `C:\Users\curti\.grok\bin\grok.exe --cwd "D:\GrokBot-SiteBuilder\matts-smog-paso-robles" -m grok-4.6 --reasoning-effort high --always-approve --output-format plain --no-alt-screen --no-plan --max-turns 80 --prompt-file "D:\GrokBot-SiteBuilder\_wsr-45-prompt.md"`
 - **Pages check:** HTTP 200 at 11:47 AM PT on 2026-08-24 (`status: built`, source `main` `/`)
 
 Static HTML/CSS/JS rebuild. Autovation-Template-Blue / WordPress was not migrated.
